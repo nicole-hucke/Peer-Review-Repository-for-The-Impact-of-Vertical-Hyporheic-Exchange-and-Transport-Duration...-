@@ -1,0 +1,7 @@
+The traps with blank data were installed at the beginning of the season, but were washed away and not found by the end of the season. 
+
+The LISST grain size distributions correspond to trap sizes within LISST size ranges (<500 microns).
+
+The full grain size distributions are the LISST + sieved weight grain size distributions, with interpolated grain sizes for comparison to bedload.
+
+All grain sizes are in microns.
